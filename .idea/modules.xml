@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/../AgentsAssignment (1)/AgentsAssignment/.idea/AgentsAssignment.iml" filepath="$PROJECT_DIR$/../AgentsAssignment (1)/AgentsAssignment/.idea/AgentsAssignment.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../Batch 4/.idea/Batch 4.iml" filepath="$PROJECT_DIR$/../Batch 4/.idea/Batch 4.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/basicrag.iml" filepath="$PROJECT_DIR$/.idea/basicrag.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../genai-epam-batch4/.idea/genai-epam-batch4.iml" filepath="$PROJECT_DIR$/../genai-epam-batch4/.idea/genai-epam-batch4.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../react-agents-langchain/.idea/react-agents-langchain.iml" filepath="$PROJECT_DIR$/../react-agents-langchain/.idea/react-agents-langchain.iml" />
+    </modules>
+  </component>
+</project>

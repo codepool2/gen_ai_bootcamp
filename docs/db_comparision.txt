@@ -1,0 +1,32 @@
+Feature	FAISS	ChromaDB
+Index Control	Manual (e.g., IndexFlatL2)	Hidden (defaults to HNSW)
+Accuracy vs Speed tradeoff	Fully configurable	Pre-optimized for good balance
+Metadata filtering	❌ Not built-in	✅ Yes
+Persistent storage	Needs manual save/load	✅ Built-in
+Custom distance metrics	✅ Yes (e.g. L2, cosine)	❌ Not exposed directly (uses cosine)
+Ease of use	🔧 Lower-level	🧠 Higher-level, simpler API
+🧠 When to use what?
+
+Use FAISS if:
+
+You need maximum control over indexing strategy
+
+You're working with millions of vectors
+
+You want to choose Flat vs IVF vs PQ vs HNSW
+
+Use Chroma if:
+
+You want quick, easy, persistent vector search
+
+You’re building RAG pipelines with LangChain
+
+You don’t want to worry about index internals
+
+Let me know if you'd like:
+
+A code example comparing FAISS and Chroma side-by-side
+
+To see how Chroma uses HNSW internally
+
+Alternatives like Qdrant or Weaviate explained too

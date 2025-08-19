@@ -1,0 +1,34 @@
+[
+    {
+        "name": "text-embedding-3-small-1",
+        "dimension": 1536,
+        "embedding_speed": 0.12389554977416992,
+        "embed_query": "name movie which is scifi",
+        "response1": "Magadheera is a reincarnation-based romantic action film.",
+        "cosine_score": "1.4122611"
+    },
+    {
+        "name": "all-mpnet-base-v2",
+        "dimension": 768,
+        "embedding_speed": 0.040314984321594236,
+        "embed_query": "name movie which is scifi",
+        "response1": "Vikramarkudu is a high-octane action movie with a cop as the hero.",
+        "cosine_score": "1.2525529"
+    },
+    {
+        "name": "multi-qa-MiniLM-L6-cos-v1",
+        "dimension": 384,
+        "embedding_speed": 0.008919382095336914,
+        "embed_query": "name movie which is scifi",
+        "response1": "Student No. 1 was Rajamouli's directorial debut starring Jr NTR.",
+        "cosine_score": "1.4079518"
+    },
+    {
+        "name": "all-MiniLM-L6-v2",
+        "dimension": 384,
+        "embedding_speed": 0.009261488914489746,
+        "embed_query": "name movie which is scifi",
+        "response1": "Vikramarkudu is a high-octane action movie with a cop as the hero.",
+        "cosine_score": "1.4041214"
+    }
+]
